@@ -1,0 +1,65 @@
+{
+  "images": [
+    {
+      "id": "bar-in-ireland-001",
+      "category": "bar-in-ireland",
+      "imagePath": "/images/bars-in-ireland/001_copper-lantern.svg"
+    },
+    {
+      "id": "bar-in-ireland-002",
+      "category": "bar-in-ireland",
+      "imagePath": "/images/bars-in-ireland/002_harbour-room.svg"
+    },
+    {
+      "id": "bar-in-ireland-003",
+      "category": "bar-in-ireland",
+      "imagePath": "/images/bars-in-ireland/003_liffey-glow.svg"
+    },
+    {
+      "id": "bar-in-ireland-004",
+      "category": "bar-in-ireland",
+      "imagePath": "/images/bars-in-ireland/004_rainy-snug.svg"
+    },
+    {
+      "id": "bar-in-ireland-005",
+      "category": "bar-in-ireland",
+      "imagePath": "/images/bars-in-ireland/005_slate-corner.svg"
+    },
+    {
+      "id": "bar-in-ireland-006",
+      "category": "bar-in-ireland",
+      "imagePath": "/images/bars-in-ireland/006_stout-window.svg"
+    },
+    {
+      "id": "irish-bar-abroad-001",
+      "category": "irish-bar-abroad",
+      "imagePath": "/images/irish-bars-abroad/001_brooklyn-session.svg"
+    },
+    {
+      "id": "irish-bar-abroad-002",
+      "category": "irish-bar-abroad",
+      "imagePath": "/images/irish-bars-abroad/002_lisbon-cellar.svg"
+    },
+    {
+      "id": "irish-bar-abroad-003",
+      "category": "irish-bar-abroad",
+      "imagePath": "/images/irish-bars-abroad/003_melbourne-pour.svg"
+    },
+    {
+      "id": "irish-bar-abroad-004",
+      "category": "irish-bar-abroad",
+      "imagePath": "/images/irish-bars-abroad/004_porto-lounge.svg"
+    },
+    {
+      "id": "irish-bar-abroad-005",
+      "category": "irish-bar-abroad",
+      "imagePath": "/images/irish-bars-abroad/005_toronto-nook.svg"
+    },
+    {
+      "id": "irish-bar-abroad-006",
+      "category": "irish-bar-abroad",
+      "imagePath": "/images/irish-bars-abroad/006_tokyo-shamrock.svg"
+    }
+  ]
+}
+

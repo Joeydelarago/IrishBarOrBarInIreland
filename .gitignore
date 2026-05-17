@@ -1,0 +1,5 @@
+node_modules/
+dist/
+openspec/
+.github/prompts
+.github/skills

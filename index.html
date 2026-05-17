@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Irish Bar or Bar in Ireland</title>
+    <meta
+      name="description"
+      content="A daily photo game where you guess whether each venue is a bar in Ireland or an Irish bar abroad."
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Daily pub-spotting challenge</p>
+        <h1>Irish Bar or Bar in Ireland</h1>
+        <p class="hero-copy">
+          Ten images. Two choices. One fresh puzzle every day at 00:00 UTC.
+        </p>
+      </header>
+
+      <main class="game-layout">
+        <section class="game-card" aria-live="polite">
+          <div class="status-row">
+            <div>
+              <p class="label">Round</p>
+              <p id="round-label" class="value">Loading...</p>
+            </div>
+            <div>
+              <p class="label">Score</p>
+              <p id="score-label" class="value">0 / 10</p>
+            </div>
+          </div>
+
+          <div class="image-frame">
+            <img id="venue-image" alt="Daily venue to classify" />
+          </div>
+
+          <div id="feedback" class="feedback" hidden>
+            <p id="feedback-message" class="feedback-message"></p>
+            <p id="feedback-detail" class="feedback-detail"></p>
+          </div>
+
+          <div id="choice-grid" class="choice-grid">
+            <button class="guess-button ireland" data-guess="bar-in-ireland" type="button">
+              Bar in Ireland
+            </button>
+            <button class="guess-button abroad" data-guess="irish-bar-abroad" type="button">
+              Irish bar abroad
+            </button>
+          </div>
+
+          <button id="advance-button" class="advance-button" type="button" hidden>
+            Next round
+          </button>
+        </section>
+
+        <aside class="sidebar-card">
+          <p class="label">Today</p>
+          <p id="date-label" class="sidebar-date"></p>
+          <p class="sidebar-copy">
+            The same ten venues appear for everyone each day. Progress is saved locally in this browser.
+          </p>
+          <div class="legend">
+            <div>
+              <span class="swatch swatch-ireland"></span>
+              <span>Bars in Ireland</span>
+            </div>
+            <div>
+              <span class="swatch swatch-abroad"></span>
+              <span>Irish bars abroad</span>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <section id="summary-card" class="summary-card" hidden>
+        <p class="eyebrow">Daily result</p>
+        <h2 id="summary-heading">You scored 0 / 10</h2>
+        <p id="summary-copy" class="summary-copy"></p>
+        <ol id="summary-list" class="summary-list"></ol>
+      </section>
+    </div>
+  </body>
+</html>
